@@ -1,4 +1,4 @@
-module example.com/go-api
+module go-api
 
 go 1.25.1
 

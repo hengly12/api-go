@@ -1,7 +1,8 @@
 package router
 
 import (
-	"example.com/go-api/handlers"
+	"go-api/handlers"
+
 	"github.com/gorilla/mux"
 )
 

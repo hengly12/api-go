@@ -5,7 +5,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"example.com/go-api/models"
+	"go-api/models"
+
 	"github.com/gorilla/mux"
 )
 

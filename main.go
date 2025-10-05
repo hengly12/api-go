@@ -4,7 +4,7 @@ import (
 	"log"
 	"net/http"
 
-	"example.com/go-api/router"
+	"go-api/router"
 )
 
 func main() {
